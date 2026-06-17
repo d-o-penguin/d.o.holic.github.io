@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="都敬秀 D.O. single-page digital profile card.">
+  <title>都敬秀 D.O. | Digital Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" aria-label="Primary">
+    <a class="brand" href="#top" aria-label="D.O. home">
+      <span class="brand-mark">D.O.</span>
+      <span class="brand-text" data-i18n="brandLabel">都敬秀</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Section navigation">
+      <a href="#profile" data-i18n="navProfile">簡介</a>
+      <a href="#music" data-i18n="navMusic">音樂</a>
+      <a href="#works" data-i18n="navWorks">作品</a>
+      <a href="#news" data-i18n="navNews">新聞</a>
+      <a href="#contact" data-i18n="navContact">連結</a>
+    </nav>
+
+    <div class="header-actions" aria-label="Display controls">
+      <button class="icon-button" id="languageToggle" type="button" aria-label="Switch language">
+        <span class="toggle-main">繁</span>
+        <span class="toggle-alt">EN</span>
+      </button>
+      <button class="icon-button" id="themeToggle" type="button" aria-label="Switch color theme">
+        <span class="theme-icon" aria-hidden="true">◐</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-label="D.O. profile hero">
+      <div class="hero-media">
+        <div class="portrait-card">
+          <div class="portrait-light"></div>
+          <div class="portrait-frame">
+            <img
+              class="portrait-photo"
+              src="https://upload.wikimedia.org/wikipedia/commons/7/73/D.O._at_the_press_conference_of_the_film_Underdog_in_January_2019.png"
+              alt="都敬秀 D.O. at the press conference of the film Underdog in January 2019"
+            >
+            <a
+              class="photo-credit"
+              href="https://commons.wikimedia.org/wiki/File:D.O._at_the_press_conference_of_the_film_Underdog_in_January_2019.png"
+              target="_blank"
+              rel="noreferrer"
+            >Wikimedia Commons</a>
+            <div class="sound-lines">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="heroEyebrow">Singer · Actor · Storyteller</p>
+        <h1>
+          <span data-i18n="heroTitle">都敬秀</span>
+          <small>D.O.</small>
+        </h1>
+        <p class="hero-summary" data-i18n="heroSummary">
+          以溫潤細膩的聲線、安靜而有重量的表演風格被記住。這是一張為都敬秀打造的雙語電子名片，收藏他的音樂氣質與代表作品。
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#music" data-i18n="heroPrimary">聽見他的聲音</a>
+          <a class="button secondary" href="#profile" data-i18n="heroSecondary">查看資料</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="quick-stats reveal" aria-label="Quick facts">
+      <article>
+        <span class="stat-number">1993</span>
+        <span class="stat-label" data-i18n="statBorn">出生年份</span>
+      </article>
+      <article>
+        <span class="stat-number">EXO</span>
+        <span class="stat-label" data-i18n="statGroup">團體身份</span>
+      </article>
+      <article>
+        <span class="stat-number">D.O.</span>
+        <span class="stat-label" data-i18n="statStage">舞台名</span>
+      </article>
+    </section>
+
+    <section class="section profile-section reveal" id="profile">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="profileEyebrow">Profile</p>
+        <h2 data-i18n="profileTitle">低調而清晰的存在感</h2>
+      </div>
+      <div class="profile-grid">
+        <div class="bio-panel">
+          <p data-i18n="profileBody">
+            都敬秀，藝名 D.O.，韓國歌手與演員。作為 EXO 成員之一，他的聲音常被形容為沉穩、乾淨、富有敘事感；在影視作品中，則以克制且真摯的角色詮釋留下深刻印象。
+          </p>
+        </div>
+        <dl class="fact-list">
+          <div>
+            <dt data-i18n="factName">本名</dt>
+            <dd data-i18n="factNameValue">都敬秀</dd>
+          </div>
+          <div>
+            <dt data-i18n="factRole">身份</dt>
+            <dd data-i18n="factRoleValue">歌手、演員</dd>
+          </div>
+          <div>
+            <dt data-i18n="factTone">音樂氣質</dt>
+            <dd data-i18n="factToneValue">R&B、抒情、Acoustic</dd>
+          </div>
+          <div>
+            <dt data-i18n="factImpression">關鍵印象</dt>
+            <dd data-i18n="factImpressionValue">溫柔、專注、真誠</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section music-section reveal" id="music">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="musicEyebrow">Music</p>
+        <h2 data-i18n="musicTitle">聲音像近距離的光</h2>
+      </div>
+      <div class="music-layout">
+        <div class="track-display">
+          <div class="disc" aria-hidden="true">
+            <span></span>
+          </div>
+          <div>
+            <p class="track-kicker" data-i18n="trackKicker">Signature mood</p>
+            <h3 data-i18n="trackTitle">細膩、乾淨、帶著呼吸感</h3>
+            <p data-i18n="trackBody">
+              從團體主唱到個人作品，他擅長把一句歌唱得靠近聽者，讓旋律保留空氣與情緒。
+            </p>
+          </div>
+        </div>
+        <div class="tag-cloud" aria-label="Music style tags">
+          <span>R&B</span>
+          <span>Ballad</span>
+          <span>Acoustic</span>
+          <span>Warm Vocal</span>
+          <span>Minimal</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section works-section reveal" id="works">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="worksEyebrow">Selected Works</p>
+        <h2 data-i18n="worksTitle">音樂與影像之間</h2>
+      </div>
+      <div class="work-grid">
+        <article class="work-card">
+          <span class="work-type" data-i18n="workTypeMusic">Music</span>
+          <h3>Empathy</h3>
+          <p data-i18n="workEmpathy">個人音樂作品，以柔和聲線與清爽編曲呈現日常情感。</p>
+        </article>
+        <article class="work-card">
+          <span class="work-type" data-i18n="workTypeGroup">Group</span>
+          <h3>EXO</h3>
+          <p data-i18n="workExo">以主唱身份參與團體作品，展現穩定音色與和聲層次。</p>
+        </article>
+        <article class="work-card">
+          <span class="work-type" data-i18n="workTypeScreen">Screen</span>
+          <h3 data-i18n="workActingTitle">影視演出</h3>
+          <p data-i18n="workActing">在戲劇與電影裡延伸表演能量，形成沉靜而可信的角色存在。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section news-section reveal" id="news">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="newsEyebrow">Hot News</p>
+        <h2 data-i18n="newsTitle">最近熱門動態</h2>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <time datetime="2025-11-05">2025.11</time>
+          <span class="source-badge" data-i18n="newsSourceAgency">韓文來源：NAVER / JTBC</span>
+          <h3 data-i18n="newsAgencyTitle">簽約 Blitzway Entertainment</h3>
+          <p class="korean-title">도경수, 블리츠웨이와 전속계약</p>
+          <p data-i18n="newsAgencyBody">都敬秀展開新篇章，加入 Blitzway Entertainment，持續兼顧演員、個人歌手與 EXO 活動。</p>
+          <a href="https://m.entertain.naver.com/home/article/437/0000463223" target="_blank" rel="noreferrer" data-i18n="newsReadMore">閱讀韓文來源</a>
+        </article>
+        <article class="news-card featured">
+          <time datetime="2025-09-16">2025.09</time>
+          <span class="source-badge" data-i18n="newsSourceSingle">韓文來源：MBC News</span>
+          <h3 data-i18n="newsSingleTitle">數位單曲 Dumb 發行</h3>
+          <p class="korean-title">도경수 컴백 확정‥디지털 싱글 '덤'</p>
+          <p data-i18n="newsSingleBody">與 Penomeco 合作的單曲 Dumb 成為近期音樂話題，也延續他參與詞曲創作的個人色彩。</p>
+          <a href="https://imnews.imbc.com/replay/2025/nwtoday/article/6753791_36807.html" target="_blank" rel="noreferrer" data-i18n="newsReadMore2">閱讀韓文來源</a>
+        </article>
+        <article class="news-card">
+          <time datetime="2025-07-07">2025.07</time>
+          <span class="source-badge" data-i18n="newsSourceAlbum">韓文來源：iMBC</span>
+          <h3 data-i18n="newsAlbumTitle">首張正規專輯 Bliss</h3>
+          <p class="korean-title">첫 번째 정규 앨범 'BLISS' 발매</p>
+          <p data-i18n="newsAlbumBody">首張個人正規專輯 Bliss 於 2025 年 7 月發行，收錄主打歌 Sing Along!，展現更完整的音樂敘事。</p>
+          <a href="https://enews.imbc.com/News/RetrieveNewsInfo/464049" target="_blank" rel="noreferrer" data-i18n="newsReadMore3">閱讀韓文來源</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section reveal" id="contact">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="contactEyebrow">Digital Card</p>
+        <h2 data-i18n="contactTitle">收藏這張名片</h2>
+      </div>
+      <div class="contact-panel">
+        <p data-i18n="contactBody">適合作為粉絲頁、作品整理或個人專題入口的單頁介紹網站。</p>
+        <div class="contact-links">
+          <a href="https://www.instagram.com/companysoosoo_/" target="_blank" rel="noreferrer" data-i18n="linkAgency">Company Soosoo</a>
+          <a href="https://www.youtube.com/results?search_query=D.O.+%EB%8F%84%EA%B2%BD%EC%88%98" target="_blank" rel="noreferrer" data-i18n="linkListen">搜尋音樂</a>
+          <a href="#top" data-i18n="linkTop">回到頂端</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
